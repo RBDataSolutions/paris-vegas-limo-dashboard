@@ -105,7 +105,7 @@ const Dashboard = ({ onLogout }: DashboardProps) => {
             <div className="relative bg-gray-50 rounded-lg sm:rounded-xl overflow-hidden">
               <iframe
                 className="w-full border-0"
-                src="https://app.powerbi.com/view?r=eyJrIjoiMzhhMmQyMjUtOWUxYi00ZGEwLTkzODYtOTMyZjhlOWQ5ZTRiIiwidCI6IjU2MDJkYmVhLWU0MWQtNDNjNi1iYTRiLWQzMjFlMTA1ZjkzMiJ9&embedImagePlaceholder=true"
+                src="https://app.powerbi.com/view?r=eyJrIjoiNzc4OTg2ODktMTZlYS00Mjg0LTk3MzAtY2I2NzY3ODFjMzZlIiwidCI6IjU2MDJkYmVhLWU0MWQtNDNjNi1iYTRiLWQzMjFlMTA1ZjkzMiJ9"
                 title="Dashboard Paris Vegas Limo"
                 style={{ 
                   height: 'clamp(400px, 70vh, 800px)',
